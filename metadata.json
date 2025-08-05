@@ -1,0 +1,5 @@
+{
+  "name": "Dekont Bilgi Çıkarıcı",
+  "description": "Dekontunuzu yükleyin ve yapay zeka ile içindeki bilgileri anında çıkarın. Bu uygulama, dekont resimlerinden veya PDF'lerinden isim, IBAN, tutar, tarih gibi önemli verileri otomatik olarak ayrıştırır.",
+  "requestFramePermissions": []
+}
